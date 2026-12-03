@@ -17,7 +17,7 @@ tokio-util = "0.7.18"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3.22", features = ["env-filter", "fmt"] }
 
-# Exact annotated tag object behind npm @openai/codex 0.161.0 / rust-v0.161.0.
+# Exact annotated tag object behind npm @openai/codex 0.173.0 / rust-v0.173.0.
 codex-app-server-protocol = { git = "https://github.com/openai/codex.git", rev = "7e21416b38834816c224ea0dfd135c3de94b2f15" }
 # Vendored at the same ref with OutgoingResponse.result relaxed back to raw
 # serde_json::Value so gateway responses relay byte-for-byte; managed by
@@ -37,7 +37,7 @@ members = [".", "vendor/app-server-transport"]
 default-members = ["."]
 
 [workspace.package]
-version = "0.161.0"
+version = "0.173.0"
 edition = "2024"
 license = "Apache-2.0"
 
