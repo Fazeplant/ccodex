@@ -53,6 +53,8 @@ const TRANSPORT_OVERLAYS = {
   "c3e23d4c4385619ecec78408766e46b7fa7dd9ad": RESULT_AS_VALUE_OVERLAY,
   // rust-v0.161.0
   "7e21416b38834816c224ea0dfd135c3de94b2f15": RESULT_AS_VALUE_OVERLAY,
+  // rust-v0.178.0
+  "fa33ba54c77c5b3075b8502471d26b9d95896309": RESULT_AS_VALUE_OVERLAY,
 };
 
 export function pinnedCodexRef(cargo = readFileSync(join(root, "relay", "Cargo.toml"), "utf8")) {
